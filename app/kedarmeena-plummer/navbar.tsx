@@ -54,7 +54,7 @@ export function Navbar() {
             </Link>
           ))}
           <Button size="sm" asChild>
-            <Link href="tel:+919876543210">
+            <Link href="tel:+919929341847">
               <Phone className="mr-2 h-4 w-4" />
               Call Now
             </Link>

@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Textarea } from "@/components/ui/textarea"
 import { Card, CardContent } from "@/components/ui/card"
-import { Phone, Mail, MapPin, Clock, Send, Facebook, Instagram, Twitter } from "lucide-react"
+import { Phone, Mail, MapPin, Clock, Send, Earth } from "lucide-react"
 import Link from "next/link"
 
 export function ContactSection() {
@@ -75,17 +75,17 @@ export function ContactSection() {
                   <div className="flex gap-3">
                     <Button variant="outline" size="icon" className="rounded-full" asChild>
                       <Link href="#">
-                        <Facebook className="h-4 w-4" />
+                        <Earth className="h-4 w-4" />
                       </Link>
                     </Button>
                     <Button variant="outline" size="icon" className="rounded-full" asChild>
                       <Link href="#">
-                        <Instagram className="h-4 w-4" />
+                        <Earth className="h-4 w-4" />
                       </Link>
                     </Button>
                     <Button variant="outline" size="icon" className="rounded-full" asChild>
                       <Link href="#">
-                        <Twitter className="h-4 w-4" />
+                        <Earth className="h-4 w-4" />
                       </Link>
                     </Button>
                   </div>

@@ -1,10 +1,10 @@
 // app/page.tsx
-import { HeroSection } from "@/components/hero-section"
-import { ServicesSection } from "@/components/services-section"
-import { WhyChooseUs } from "@/components/why-choose-us"
-import { EmergencySection } from "@/components/emergency-section"
-import { TestimonialsSection } from "@/components/testimonials-section"
-import { ContactSection } from "@/components/contact-section"
+import { HeroSection } from "./hero-section" 
+import { ServicesSection } from "./services-section"
+import { WhyChooseUs } from "./why-choose-us" 
+import { EmergencySection } from "./emergency-section"
+import { TestimonialsSection } from "./testimonials-section" 
+import { ContactSection } from "./contact-section" 
 
 export default function Home() {
   return (

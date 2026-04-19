@@ -23,9 +23,9 @@ export function EmergencySection() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" variant="secondary" className="gap-2 text-lg" asChild>
-              <Link href="tel:+919876543210">
+              <Link href="tel:+919929341847">
                 <Phone className="h-5 w-5" />
-                Call Emergency: +91 98765 43210
+                Call Emergency: +91 99293 41847
               </Link>
             </Button>
             <Button size="lg" variant="outline" className="bg-transparent text-white border-white hover:bg-white/10" asChild>
